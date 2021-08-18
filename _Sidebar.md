@@ -1,3 +1,10 @@
 ## RESOURCES
 1. [DNAC-TEMPLATES](https://github.com/kebaldwi/DNAC-TEMPLATES#dnac-templates-)
 2. [DNAC Template LABS](https://github.com/kebaldwi/DNAC-TEMPLATES/tree/master/LABS#dnac-template-labs)
+   1. [PnP Preparation](./LAB1-PNP-PREP/README.md#PnP)
+   2. [Onboarding Templates](./LAB2-Onboarding-Template/README.md#Day0)
+   3. [Day N Templates](./LAB3-DayN-Template/README.md#DayN) 
+   4. [Composite Templates](./LAB4-Composite-Template/README.md#Composite) 
+   5. [Application Policys](./LAB5-Application-Policy/README.md#Application) 
+   6. [Telemetry](./LAB6-Telemetry-Enablement/README.md#Telemetry)
+   7. [Advanced Automation](./LAB7-Advanced-Automation/README.md#Advanced)
