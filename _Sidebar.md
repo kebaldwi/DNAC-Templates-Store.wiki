@@ -1,5 +1,13 @@
 ## RESOURCES
 1. [DNAC-TEMPLATES](https://github.com/kebaldwi/DNAC-TEMPLATES#dnac-templates-)
+   1. [PnP Workflow](./PnP-Workflow.md#pnp-workflow)
+   2. [Variables](./Variables.md#variables)
+   3. [Velocity Scripting](./Velocity.md#velocity-scripting)
+   4. [Building Templates](./Templates.md#building-templates)
+   5. [Onboarding Templates](./Onboarding.md#onboarding-templates-and-flows)
+   6. [DayN Templates](./DayN.md#day-n-templates-and-flows)
+   7. [Advanced Velocity](./AdvancedVelocity.md#advanced-velocity)
+   8. [Troubleshooting](./TroubleShoot.md#Troubleshooting)
 2. [DNAC Template LABS](https://github.com/kebaldwi/DNAC-TEMPLATES/tree/master/LABS#dnac-template-labs)
    1. [PnP Preparation](./LAB1-PNP-PREP/README.md#PnP)
    2. [Onboarding Templates](./LAB2-Onboarding-Template/README.md#Day0)
