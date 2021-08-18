@@ -1,5 +1,5 @@
 ## RESOURCES
-1. [DNAC-TEMPLATES](https://github.com/kebaldwi/DNAC-TEMPLATES#dnac-templates-)
+1. [DNAC-TEMPLATES Tutorials](https://github.com/kebaldwi/DNAC-TEMPLATES#dnac-templates-)
    1. [PnP Workflow](./PnP-Workflow.md#pnp-workflow)
    2. [Variables](./Variables.md#variables)
    3. [Velocity Scripting](./Velocity.md#velocity-scripting)
